@@ -1,1 +1,1 @@
-# Almost-Sorted-algo
+# Almost-Sorted-algo The function checks if an array can be sorted by either swapping two elements or reversing one continuous subarray. It compares the array with its sorted version and outputs the appropriate operation if possible, otherwise prints "no".
